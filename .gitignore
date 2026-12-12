@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+plasticwatch.db
+uploads/
+yolov8n.pt
+.streamlit/secrets.toml
